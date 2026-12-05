@@ -21,4 +21,4 @@ Estudante de **Engenharia da Computação** na **Universidade do Vale do Itajaí
 ### Contato
 
 * **GitHub:** [@Lucas-Kersting](https://github.com/Lucas-Kersting)
-* **LinkedIn:** [@lukf](www.linkedin.com/in/lucas-francisco-kersting-634b24401)
+* **LinkedIn:** (www.linkedin.com/in/lucas-francisco-kersting-634b24401)
